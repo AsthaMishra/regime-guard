@@ -84,20 +84,6 @@ All circuit breakers are enforced **on-chain** in `transition_regime.rs`. They c
 
 ---
 
-## Prize Eligibility (Ranger Hackathon)
-
-| Requirement | Status |
-|---|---|
-| Base asset = USDC | PASS |
-| Minimum 10% APY | PASS (11.23% backtested) |
-| 3-month rolling tenor | PASS (user lockup enforced on-chain) |
-| No circular YBS dependencies | PASS (plain USDC lending only) |
-| No junior tranche / insurance | PASS |
-| No DEX LP vaults | PASS |
-| No high-leverage looping (health < 1.05) | PASS (floor at 1.15) |
-
----
-
 ## Program Architecture
 
 ```
