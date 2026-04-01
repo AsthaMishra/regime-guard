@@ -1,0 +1,43 @@
+# ── Anchor / Solana ──────────────────────────────────────────────
+.anchor
+target/
+test-ledger/
+**/*.rs.bk
+
+# ── Secrets & credentials ────────────────────────────────────────
+*.key
+*.pem
+*.keystore
+wallet.json
+keypair.json
+id.json
+.env
+.env.*
+!.env.example
+
+# ── Node / Bot ───────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.yarn/
+dist/
+build/
+
+# ── Python / Backtest ────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+backtest/funding_rates.csv
+backtest/calibration.csv
+
+# ── OS ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo

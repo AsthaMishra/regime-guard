@@ -1,0 +1,18 @@
+[workspace]
+members = [
+    "programs/*"
+]
+resolver = "2"
+
+[profile.release]
+overflow-checks = true   # keep — safety net for any non-checked arithmetic
+opt-level = "z"          # optimize for binary size
+lto = "fat"              # full link-time optimization across all crates
+codegen-units = 1        # single codegen unit for best whole-program optimization
+panic = "abort"          # removes unwinding machinery, shrinks binary
+
+
+[profile.release.build-override]
+opt-level = 3
+incremental = false
+codegen-units = 1
